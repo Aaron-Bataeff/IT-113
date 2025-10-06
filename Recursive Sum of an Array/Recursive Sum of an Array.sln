@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Recursive Sum of an Array", "Recursive Sum of an Array\Recursive Sum of an Array.csproj", "{A3546ECD-7FD4-4E89-8EB6-CB8CD218458D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3546ECD-7FD4-4E89-8EB6-CB8CD218458D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3546ECD-7FD4-4E89-8EB6-CB8CD218458D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3546ECD-7FD4-4E89-8EB6-CB8CD218458D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3546ECD-7FD4-4E89-8EB6-CB8CD218458D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {78FFA3C6-983E-4F06-B11C-F724CC97C427}
+	EndGlobalSection
+EndGlobal

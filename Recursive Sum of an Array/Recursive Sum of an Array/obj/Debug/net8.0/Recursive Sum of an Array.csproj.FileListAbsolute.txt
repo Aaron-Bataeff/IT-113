@@ -1,0 +1,14 @@
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\bin\Debug\net8.0\Recursive Sum of an Array.exe
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\bin\Debug\net8.0\Recursive Sum of an Array.deps.json
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\bin\Debug\net8.0\Recursive Sum of an Array.runtimeconfig.json
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\bin\Debug\net8.0\Recursive Sum of an Array.dll
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\bin\Debug\net8.0\Recursive Sum of an Array.pdb
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.AssemblyInfoInputs.cache
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.AssemblyInfo.cs
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.csproj.CoreCompileInputs.cache
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.dll
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\refint\Recursive Sum of an Array.dll
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.pdb
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\Recursive Sum of an Array.genruntimeconfig.cache
+C:\Users\there\Documents\IT 113\Recursive Sum of an Array\Recursive Sum of an Array\obj\Debug\net8.0\ref\Recursive Sum of an Array.dll
