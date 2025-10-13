@@ -1,0 +1,14 @@
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\bin\Debug\net8.0\Impact of Data Set Size on Performance.exe
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\bin\Debug\net8.0\Impact of Data Set Size on Performance.deps.json
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\bin\Debug\net8.0\Impact of Data Set Size on Performance.runtimeconfig.json
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\bin\Debug\net8.0\Impact of Data Set Size on Performance.dll
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\bin\Debug\net8.0\Impact of Data Set Size on Performance.pdb
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.AssemblyInfoInputs.cache
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.AssemblyInfo.cs
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.csproj.CoreCompileInputs.cache
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.dll
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\refint\Impact of Data Set Size on Performance.dll
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.pdb
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\Impact of Data Set Size on Performance.genruntimeconfig.cache
+C:\Users\there\Documents\IT 113\Impact of Data Set Size on Performance\Impact of Data Set Size on Performance\obj\Debug\net8.0\ref\Impact of Data Set Size on Performance.dll

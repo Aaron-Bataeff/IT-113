@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Impact of Data Set Size on Performance/1.0.0": {
+        "runtime": {
+          "Impact of Data Set Size on Performance.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Impact of Data Set Size on Performance/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
