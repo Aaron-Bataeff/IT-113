@@ -1,0 +1,14 @@
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\bin\Debug\net8.0\BuilderPatternDemo.exe
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\bin\Debug\net8.0\BuilderPatternDemo.deps.json
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\bin\Debug\net8.0\BuilderPatternDemo.runtimeconfig.json
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\bin\Debug\net8.0\BuilderPatternDemo.dll
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\bin\Debug\net8.0\BuilderPatternDemo.pdb
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.AssemblyInfoInputs.cache
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.AssemblyInfo.cs
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.csproj.CoreCompileInputs.cache
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.dll
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\refint\BuilderPatternDemo.dll
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.pdb
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\BuilderPatternDemo.genruntimeconfig.cache
+C:\Users\there\Documents\IT 112\BuilderPatternDemo\BuilderPatternDemo\obj\Debug\net8.0\ref\BuilderPatternDemo.dll
