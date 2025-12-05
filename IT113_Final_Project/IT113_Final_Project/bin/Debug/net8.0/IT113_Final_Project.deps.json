@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "IT113_Final_Project/1.0.0": {
+        "runtime": {
+          "IT113_Final_Project.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IT113_Final_Project/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
